@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "elmony-react-native-expo-template",
+    "slug": "elmony-react-native-expo-template",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": false }
+  }
+}
